@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+body {
+    height: 100vh;
+}
+header {
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background-color: aquamarine;
+}
+main {
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+}
+footer {
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: blueviolet;
+}
